@@ -4,3 +4,4 @@ class pricing{
         return fee;
     }
 }
+
