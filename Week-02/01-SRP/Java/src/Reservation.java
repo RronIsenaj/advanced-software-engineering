@@ -8,4 +8,19 @@ public final class Reservation {
         this.course = course;
         this.cents = cents;
     }
+
+    public String student() {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'student'");
+    }
+
+    public String course() {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'course'");
+    }
+
+    public int cents() {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'cents'");
+    }
 }
