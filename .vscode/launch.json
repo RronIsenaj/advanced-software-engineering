@@ -1,0 +1,42 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "aab_c048a06f"
+        },
+        {
+            "type": "java",
+            "name": "ReservationTest",
+            "request": "launch",
+            "mainClass": "ReservationTest",
+            "projectName": "aab_c048a06f"
+        },
+        {
+            "type": "java",
+            "name": "ISPPara",
+            "request": "launch",
+            "mainClass": "lab.ISPPara",
+            "projectName": "aab_c048a06f"
+        },
+        {
+            "type": "java",
+            "name": "LspLab",
+            "request": "launch",
+            "mainClass": "lab.LspLab",
+            "projectName": "aab_c048a06f"
+        }
+    ]
+}
